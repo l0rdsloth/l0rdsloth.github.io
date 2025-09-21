@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(48, 48, 48);
+    font-family: 'Times New Roman', serif;
+}
+h1{
+    text-align: center;
+    padding-top: 3em;
+    padding-bottom: 3em;
+    color:rgb(222, 215, 28);
+    font-weight:bolder;
+}
+.card{
+    text-align: center;
+    font-size: larger;
+    color: rgb(48, 48, 48);
+    font-weight: bold;
+}
+.custom-btn-color{
+    background-color: rgb(222, 215, 28);
+    font-weight: bold;
+    color: rgb(55, 55, 55);
+    font-size: large;
+}
+.custom-btn-color:hover{
+    background-color: rgb(238, 231, 30);
+    font-weight: bold;
+    color: white;
+}
+footer{
+    text-align: center;
+    color:rgb(222, 215, 28);
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+      }

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>100 Questions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <style>
+      
+    </style>
+</head>
+<body>
+    <h1>100 QUESTIONS</h1>
+
+    <div class="d-flex justify-content-center">
+      <div class="card border border-2 w-75 p-5">
+        <div class="card-body">
+          <div id = data></div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="d-flex justify-content-center" style="padding-top: 4em;">
+      <button type="button" class="btn custom-btn-color" onClick = QuotesAPI.getQuotes()>
+        Next Question
+      </button>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="ModalLabel" tabindex="-1" aria-labelledby="ModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content text-center">
+          <div class="modal-header">
+            <h2 class="modal-title text-center fs-5" id="exampleModalLabel">Welcome!</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            Welcome to 100 Questions!
+            <br>
+            This game is designed to give a random question for people to answer. Each question is meant to spark and create a meaningful conversation.
+            Once the question has been answered, click on the next button question to find a new question. 
+            <br>
+            Ready to play?
+            <br>
+            <br>
+            <i>All credit is given to The School Of Life, the original creators of the game.</i>
+            <br>
+            <br>
+            <i>The Web Version was created by Yasmin Shah.</i>
+          </div>
+          <div class="modal-footer justify-content-center">
+            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Let's Play!</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <footer>
+      <i>All credit is given to The School Of Life, the original creators of the game.</i>
+      <br>
+      <p>Yasmin Shah 2025</p>
+    </footer>
+
+</body>
+
+<script>
+
+
+</script>
+
+</html>
